@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0d1117"/>
+  <path d="M32 8 L52 16 L52 32 C52 43 43 52 32 56 C21 52 12 43 12 32 L12 16 Z" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M32 14 L47 21 L47 32 C47 40 40.5 47 32 50 C23.5 47 17 40 17 32 L17 21 Z" fill="#10b981" fill-opacity="0.12"/>
+  <text x="32" y="38" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="14" font-weight="900" fill="#10b981">EGS</text>
+</svg>
